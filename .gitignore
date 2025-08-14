@@ -1,0 +1,14 @@
+# CLion project files
+.idea/
+
+# CMake build directories
+cmake-build-*/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Backup files
+*.swp
+*.swo
+*~
